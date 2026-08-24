@@ -33,3 +33,14 @@ Float Support: Supports decimal amounts (e.g., 45.50).
 Itemized List: Prints each recorded expense with an index using enumerate().
 
 Total Calculation: Sums up expenses using sum() and formats the output to two decimal places (₹).
+
+# RANDOM PASSWORD GENERATOR
+
+A simple Python program that generates a secure, random password based on the length specified by the user.
+
+This tool asks the user how long they want their password to be, then creates a strong password using a mix of letters (A-Z, a-z) and numbers (0-9).
+
+Features
+Custom Length: Allows the user to choose any password length.
+Letters & Numbers: Generates complex passwords using upper/lowercase letters and digits.
+Error Handling: Prevents crashes if the user types an invalid input (like text instead of a number).
